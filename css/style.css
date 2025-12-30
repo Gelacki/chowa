@@ -1,0 +1,341 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --color-dark-green: #1e4f28; /* Verde Floresta Escuro (Fundo/Header) */
+  --color-light-green: #90ee90; /* Verde Claro (Destaques) */
+  --color-accent-green: #7cfc00; /* Verde Limão (Botões CTA) */
+  --color-white: #ffffff;
+  --color-text: #efefef;
+  --font-main: "Arial", sans-serif;
+  --font-secondary: "Helvetica Neue", sans-serif;
+  --font-header: "roboto", sans-serif;
+}
+
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-white);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Header */
+.header {
+  background-color: var(--color-dark-green);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-family: var(--font-header);
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--color-white);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav ul li {
+  margin-left: 2rem;
+}
+
+nav ul li a {
+  color: var(--color-white);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: var(--color-accent-green);
+}
+
+nav ul li.active a {
+  color: var(--color-accent-green);
+}
+
+/* Main Content */
+main {
+  margin-top: 80px; /* Account for fixed header */
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(
+    to right,
+    var(--color-dark-green),
+    var(--color-light-green)
+  );
+  color: var(--color-white);
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.hero h1 {
+  font-family: var(--font-header);
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  background-color: var(--color-accent-green);
+  color: var(--color-dark-green);
+  padding: 0.75rem 1.5rem;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: var(--color-light-green);
+}
+
+/* Sections */
+section {
+  padding: 3rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+section h2 {
+  font-family: var(--font-header);
+  font-size: 2rem;
+  color: var(--color-dark-green);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+section p {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* About Section */
+.about {
+  background-color: var(--color-light-green);
+  color: var(--color-dark-green);
+}
+
+/* Classes Section */
+.classes {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.title-classes {
+  width: 100%;
+  font-family: var(--font-header);
+  font-size: 2rem;
+  color: var(--color-dark-green);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.class-card {
+  background-color: var(--color-white);
+  border: 2px solid var(--color-light-green);
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin: 1rem;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.class-card h3 {
+  color: var(--color-dark-green);
+  margin-bottom: 1rem;
+}
+
+/* Schedule Section */
+.schedule {
+  background-color: var(--color-white);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 2rem;
+}
+
+th,
+td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: var(--color-dark-green);
+  color: var(--color-white);
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Contact Info */
+.contact-info {
+  background-color: var(--color-light-green);
+  color: var(--color-dark-green);
+}
+
+.contact-info p {
+  margin-bottom: 0.5rem;
+}
+
+/* Contact Form */
+.contact-form {
+  background-color: var(--color-white);
+}
+
+form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  color: var(--color-dark-green);
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: var(--font-main);
+}
+
+textarea {
+  height: 150px;
+  resize: vertical;
+}
+
+button[type="submit"] {
+  background-color: var(--color-accent-green);
+  color: var(--color-dark-green);
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+  background-color: var(--color-light-green);
+}
+
+/* Gallery Styles */
+.gallery {
+  padding: 3rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.album {
+  margin-bottom: 2rem;
+}
+
+.album h3 {
+  color: var(--color-dark-green);
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.gallery-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.gallery-item {
+  background-color: var(--color-white);
+  border: 2px solid var(--color-light-green);
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 1rem;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.gallery-item p {
+  margin-top: 0.5rem;
+  color: var(--color-dark-green);
+}
+
+/* Instructor Cards */
+.instructor-card {
+  display: flex;
+  justify-content: center;
+  border: 2px solid var(--color-light-green);
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin: 1rem;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.instructor-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  object-fit: cover;
+}
+
+.instructor-card h3 {
+  color: var(--color-dark-green);
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+footer {
+  background-color: var(--color-dark-green);
+  color: var(--color-white);
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
